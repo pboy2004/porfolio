@@ -7,7 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Car poster images - easy to add/remove/modify
 const carPosters = [
-  { id: 1, src: '/images/audi rs7.jpg', title: 'Audi RS7', category: 'Poster Design' },
+    { id: 1, src: '/images/audi rs7.jpg', title: 'Audi RS7', category: 'Poster Design' },
   { id: 2, src: '/images/ferrari laferrari_.jpg', title: 'Ferrari LaFerrari', category: 'Poster Design' },
   { id: 3, src: '/images/porsche gt3 rs.jpg', title: 'Porsche GT3 RS', category: 'Poster Design' },
   { id: 4, src: '/images/lambo.jpg', title: 'Lamborghini Revuelto', category: 'Poster Design' },
@@ -35,63 +35,71 @@ const carPosters = [
   { id: 26, src: '/images/skyline.jpg', title: 'Nissan Skyline', category: 'Poster Design' },
   { id: 27, src: '/images/supra mk4.jpg', title: 'Toyota Supra MK4', category: 'Poster Design' },
   { id: 28, src: '/images/ferrari stradal.jpg', title: 'Ferrari Stradal', category: 'Poster Design' },
-  { id: 29, src: '/images/Mclaren 765lt.jpg', title: 'Mclaren 765lt', category: 'Poster Design' },
-  { id: 30, src: '/images/Mclaren senna.jpg', title: 'Mclaren senna', category: 'Poster Design' },
-  { id: 31, src: '/images/Toyota Supra MK4.jpg', title: 'Toyota Supra MK4', category: 'Poster Design' },
-  { id: 32, src: '/images/BMW M5 E60.jpg', title: 'BMW M5 E60', category: 'Poster Design' },
-  { id: 33, src: '/images/koenigsegg jesko absolute.jpg', title: 'Koenigsegg Jesko Absolute', category: 'Poster Design' },
-  { id: 34, src: '/images/BMW M2 G87.jpg', title: 'BMW M2 G87', category: 'Poster Design' },
-  { id: 35, src: '/images/BMW M4 G82.jpg', title: 'BMW M4 G82', category: 'Poster Design' },
-  { id: 36, src: '/images/lamborghini aventador svj 63.jpg', title: 'Lamborghini Aventador SVJ 63', category: 'Poster Design' },
-  { id: 37, src: '/images/lamborghini huracan ste.jpg', title: 'Lamborghini Huracan STE', category: 'Poster Design' },
-  { id: 38, src: '/images/nissan gtr r34.jpg', title: 'Nissan GTR R34', category: 'Poster Design' },
-  { id: 39, src: '/images/Rolls-Royce Waith black badge.jpg', title: 'Rolls-Royce Waith black badge', category: 'Poster Design' },
-  { id: 40, src: '/images/Pagani Huayra BC.jpg', title: 'Pagani Huayra BC', category: 'Poster Design' },
-  { id: 41, src: '/images/Audi RS6 Avant.jpg', title: 'Audi RS6 Avant', category: 'Poster Design' },
-  { id: 42, src: '/images/porsche cayman.jpg', title: 'Porsche Cayman', category: 'Poster Design' },
-  { id: 43, src: '/images/porsche taycan.jpg', title: 'Porsche Taycan', category: 'Poster Design' },
-  { id: 44, src: '/images/Dodge Challenger Hellcat.jpg', title: 'Dodge Challenger Hellcat', category: 'Poster Design' },
-  { id: 45, src: '/images/BMW M3 Competition.jpg', title: 'BMW M3 Competition', category: 'Poster Design' },
-  { id: 46, src: '/images/Corvette.jpg', title: 'Corvette', category: 'Poster Design' },
-  { id: 47, src: '/images/corvette c7 a3.jpg', title: 'corvette c7', category: 'Poster Design' },
-  { id: 48, src: '/images/ferraria1.jpg', title: 'Ferrari F40', category: 'Poster Design' },
-  { id: 49, src: '/images/gtr35.jpg', title: 'Nissan GTR R 35', category: 'Poster Design' },
-  { id: 50, src: '/images/jeep.jpg', title: 'Jeep Wrangler', category: 'Poster Design' },
-  { id: 51, src: '/images/mclaren p1.jpg', title: 'mclaren p1', category: 'Poster Design' },
-  { id: 52, src: '/images/skylinea1.jpg', title: 'skyline (gtr r34)', category: 'Poster Design' },
-  { id: 53, src: '/images/supra a3.jpg', title: 'Toyota Supra MK5', category: 'Poster Design' },
-  { id: 54, src: '/images/BMW M340i.jpg', title: 'BMW M340i', category: 'Poster Design' },
-  { id: 55, src: '/images/Porsche 911.jpg', title: 'Porsche 911', category: 'Poster Design' },
 
-];
-const aiPosters = [
-  { id: 100, src: "/images/ai Ford F-150 Raptor R.jpg", title: "Ford F-150 Raptor R", category: "AI Work" },
-  { id: 101, src: "/images/ai Chevrolet Camaro ZL1.jpg", title: "Chevrolet Camaro ZL1", category: "AI Work" },
-  { id: 102, src: "/images/ai Lamborghini Huracán Sterrato.jpg", title: "Lamborghini Huracán Sterrato", category: "AI Work" },
-  { id: 114, src: "/images/ai Audi RS Q8.jpg", title: "Audi RS Q8", category: "AI Work" },
-  { id: 116, src: "/images/ai Mercedes-AMG G63.jpg", title: "Mercedes-AMG G63", category: "AI Work" },
-  { id: 103, src: "/images/ai Maserati GranTurismo Folgore.jpg", title: "Maserati GranTurismo Folgore", category: "AI Work" },
-  { id: 104, src: "/images/ai Rolls-Royce Spectre.jpg", title: "Rolls-Royce Spectre", category: "AI Work" },
-  { id: 105, src: "/images/ai Aston Martin Vanquish.jpg", title: "Aston Martin Vanquish", category: "AI Work" },
-  { id: 115, src: "/images/ai Porsche 911.jpg", title: "Porsche 911", category: "AI Work" },
-  { id: 117, src: "/images/ai Jaguar XKRS.jpg", title: "Jaguar XKRS", category: "AI Work" },
-  { id: 106, src: "/images/ai Koenigsegg Regera.jpg", title: "Koenigsegg Regera", category: "AI Work" },
-  { id: 107, src: "/images/ai Pagani Huayra.jpg", title: "Pagani Huayra", category: "AI Work" },
-  { id: 108, src: "/images/ai Bugatti Chiron Super Sport.jpg", title: "Bugatti Chiron Super Sport", category: "AI Work" },
-  { id: 119, src: "/images/ai ferrari la ferrari.jpg", title: "Ferrari La Ferrari", category: "AI Work" },
-  { id: 118, src: "/images/ai McLaren F1.jpg", title: "McLaren F1", category: "AI Work" },
-  { id: 109, src: "/images/ai McLaren Artura.jpg", title: "McLaren Artura", category: "AI Work" },
-  { id: 110, src: "/images/ai Nissan Z Nismo.jpg", title: "Nissan Z Nismo", category: "AI Work" },
-  { id: 111, src: "/images/ai Supra MK5.jpg", title: "Supra MK5", category: "AI Work" },
-  { id: 113, src: "/images/ai bmw m4 cswith filter.jpg", title: "BMW M4 cs", category: "AI Work" },
-  { id: 120, src: "/images/ai Porsche 718 Cayman GT4.jpg", title: "Porsche 718 Cayman GT4", category: "AI Work" },
+  // Collection 2
+  { id: 29, src: '/images/collection2/aston martin valkyrie.jpg', title: 'Aston Martin Valkyrie', category: 'Poster Design' },
+  { id: 30, src: '/images/collection2/aston martin vantage s.jpg', title: 'Aston Martin Vantage S', category: 'Poster Design' },
+  { id: 31, src: '/images/collection2/audi r8.jpg', title: 'Audi R8', category: 'Poster Design' },
+  { id: 32, src: '/images/collection2/BMW m3 cs.jpg', title: 'BMW M3 CS', category: 'Poster Design' },
+  { id: 33, src: '/images/collection2/BMW m4 competition.jpg', title: 'BMW M4 Competition', category: 'Poster Design' },
+  { id: 34, src: '/images/collection2/bugatti bolide.jpg', title: 'Bugatti Bolide', category: 'Poster Design' },
+  { id: 35, src: '/images/collection2/bugatti tourbillon.jpg', title: 'Bugatti Tourbillon', category: 'Poster Design' },
+  { id: 36, src: '/images/collection2/corvette z06 c7.jpg', title: 'Chevrolet Corvette Z06 (C7)', category: 'Poster Design' },
+  { id: 37, src: '/images/collection2/corvette z06 c8.jpg', title: 'Chevrolet Corvette Z06 (C8)', category: 'Poster Design' },
+  { id: 38, src: '/images/collection2/dodge challenger srt demon 170.jpg', title: 'Dodge Challenger SRT Demon 170', category: 'Poster Design' },
+  { id: 39, src: '/images/collection2/ferrari 488 pista.jpg', title: 'Ferrari 488 Pista', category: 'Poster Design' },
+  { id: 40, src: '/images/collection2/ferrari daytona sp3.jpg', title: 'Ferrari Daytona SP3', category: 'Poster Design' },
+  { id: 41, src: '/images/collection2/ferrari sf90 stradale.jpg', title: 'Ferrari SF90 Stradale', category: 'Poster Design' },
+  { id: 42, src: '/images/collection2/ford shelby gt500.jpg', title: 'Ford Mustang Shelby GT500', category: 'Poster Design' },
+  { id: 43, src: '/images/collection2/koenigsegg jesko absolut.jpg', title: 'Koenigsegg Jesko Absolut', category: 'Poster Design' },
+  { id: 44, src: '/images/collection2/lamborghini veneno.jpg', title: 'Lamborghini Veneno', category: 'Poster Design' },
+  { id: 45, src: '/images/collection2/mclaren 750s.jpg', title: 'McLaren 750S', category: 'Poster Design' },
+  { id: 46, src: '/images/collection2/mclaren p1.jpg', title: 'McLaren P1', category: 'Poster Design' },
+  { id: 47, src: '/images/collection2/mercedes amg gt black series.jpg', title: 'Mercedes-AMG GT Black Series', category: 'Poster Design' },
+  { id: 48, src: '/images/collection2/mercedes amg gt.jpg', title: 'Mercedes-AMG GT', category: 'Poster Design' },
+  { id: 49, src: '/images/collection2/nissan gtr34 skyline.jpg', title: 'Nissan Skyline GT-R (R34)', category: 'Poster Design' },
+  { id: 50, src: '/images/collection2/porsche 911 carrera s.jpg', title: 'Porsche 911 Carrera S', category: 'Poster Design' },
+  { id: 51, src: '/images/collection2/porsche carrera 4s.jpg', title: 'Porsche 911 Carrera 4S', category: 'Poster Design' },
+  { id: 52, src: '/images/collection2/toyota supra mk4.jpg', title: 'Toyota Supra MK4 (A80)', category: 'Poster Design' },
+
+  // Original collection continued
+  { id: 53, src: '/images/Mclaren 765lt.jpg', title: 'Mclaren 765lt', category: 'Poster Design' },
+  { id: 54, src: '/images/Mclaren senna.jpg', title: 'Mclaren senna', category: 'Poster Design' },
+  { id: 55, src: '/images/Toyota Supra MK4.jpg', title: 'Toyota Supra MK4', category: 'Poster Design' },
+  { id: 56, src: '/images/BMW M5 E60.jpg', title: 'BMW M5 E60', category: 'Poster Design' },
+  { id: 57, src: '/images/koenigsegg jesko absolute.jpg', title: 'Koenigsegg Jesko Absolute', category: 'Poster Design' },
+  { id: 58, src: '/images/BMW M2 G87.jpg', title: 'BMW M2 G87', category: 'Poster Design' },
+  { id: 59, src: '/images/BMW M4 G82.jpg', title: 'BMW M4 G82', category: 'Poster Design' },
+  { id: 60, src: '/images/lamborghini aventador svj 63.jpg', title: 'Lamborghini Aventador SVJ 63', category: 'Poster Design' },
+  { id: 61, src: '/images/lamborghini huracan ste.jpg', title: 'Lamborghini Huracan STE', category: 'Poster Design' },
+  { id: 62, src: '/images/nissan gtr r34.jpg', title: 'Nissan GTR R34', category: 'Poster Design' },
+  { id: 63, src: '/images/Rolls-Royce Waith black badge.jpg', title: 'Rolls-Royce Waith black badge', category: 'Poster Design' },
+  { id: 64, src: '/images/Pagani Huayra BC.jpg', title: 'Pagani Huayra BC', category: 'Poster Design' },
+  { id: 65, src: '/images/Audi RS6 Avant.jpg', title: 'Audi RS6 Avant', category: 'Poster Design' },
+  { id: 66, src: '/images/porsche cayman.jpg', title: 'Porsche Cayman', category: 'Poster Design' },
+  { id: 67, src: '/images/porsche taycan.jpg', title: 'Porsche Taycan', category: 'Poster Design' },
+  { id: 68, src: '/images/Dodge Challenger Hellcat.jpg', title: 'Dodge Challenger Hellcat', category: 'Poster Design' },
+  { id: 69, src: '/images/BMW M3 Competition.jpg', title: 'BMW M3 Competition', category: 'Poster Design' },
+  { id: 70, src: '/images/Corvette.jpg', title: 'Corvette', category: 'Poster Design' },
+  { id: 71, src: '/images/corvette c7 a3.jpg', title: 'corvette c7', category: 'Poster Design' },
+  { id: 72, src: '/images/ferraria1.jpg', title: 'Ferrari F40', category: 'Poster Design' },
+  { id: 73, src: '/images/gtr35.jpg', title: 'Nissan GTR R 35', category: 'Poster Design' },
+  { id: 74, src: '/images/jeep.jpg', title: 'Jeep Wrangler', category: 'Poster Design' },
+  { id: 75, src: '/images/mclaren p1.jpg', title: 'mclaren p1', category: 'Poster Design' },
+  { id: 76, src: '/images/skylinea1.jpg', title: 'skyline (gtr r34)', category: 'Poster Design' },
+  { id: 77, src: '/images/supra a3.jpg', title: 'Toyota Supra MK5', category: 'Poster Design' },
+  { id: 78, src: '/images/BMW M340i.jpg', title: 'BMW M340i', category: 'Poster Design' },
+  { id: 79, src: '/images/Porsche 911.jpg', title: 'Porsche 911', category: 'Poster Design' },
 ];
 
 const WorksSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const titleRef = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
-  const [selectedImage, setSelectedImage] = useState<typeof carPosters[0] | null>(null);
+
+  const [selectedImage, setSelectedImage] = useState<
+    typeof carPosters[0] | null
+  >(null);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -120,6 +128,7 @@ const WorksSection = () => {
 
       // Grid items animation
       const items = grid.querySelectorAll('.poster-item');
+
       gsap.fromTo(
         items,
         { opacity: 0, y: 50, scale: 0.95 },
@@ -150,20 +159,23 @@ const WorksSection = () => {
     >
       {/* Background elements */}
       <div className="absolute inset-0 bg-gradient-to-b from-dark via-dark-secondary/30 to-dark" />
-      
+
       {/* Decorative line */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent via-neon/30 to-transparent" />
 
       <div className="relative z-10 w-full px-6 lg:px-12 xl:px-20">
         <div className="max-w-7xl mx-auto">
+
           {/* Section Header */}
           <div ref={titleRef} className="mb-12 lg:mb-16">
             <p className="font-mono text-xs tracking-[0.2em] text-neon uppercase mb-4">
               Portfolio
             </p>
+
             <h2 className="font-heading font-bold text-4xl sm:text-5xl lg:text-6xl text-foreground mb-4">
               Selected <span className="text-neon">Works</span>
             </h2>
+
             <p className="text-muted-foreground text-base lg:text-lg max-w-2xl">
               Manually designed automotive posters driven by visual experimentation and graphic identity.
             </p>
@@ -186,89 +198,38 @@ const WorksSection = () => {
                   alt={poster.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
-                
+
                 {/* Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-300" />
-                
+
                 {/* Content */}
                 <div className="absolute inset-0 flex flex-col justify-end p-3 sm:p-4">
                   <p className="font-mono text-[10px] sm:text-xs text-neon uppercase tracking-wider mb-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
                     {poster.category}
                   </p>
+
                   <h3 className="font-heading font-semibold text-sm sm:text-base text-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0 delay-75">
                     {poster.title}
                   </h3>
                 </div>
-                
-                
+
                 {/* Hover glow */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
                   <div className="absolute inset-0 shadow-neon" />
                 </div>
-                
+
                 {/* Corner accent */}
                 <div className="absolute top-2 right-2 w-2 h-2 bg-neon rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
             ))}
-          </div>
-          {/* Section Header */}
-          <div ref={titleRef} className="mb-12 lg:mb-16">
-          
-            <h2 className="mt-16 font-heading font-bold text-4xl sm:text-5xl lg:text-6xl text-foreground mb-4">
-              AI <span className="text-neon">Works</span>
-            </h2>
-            <p className="text-muted-foreground text-base lg:text-lg max-w-2xl">
-              Concept posters created with AI tools, exploring new visual directions and creative workflows.
-            </p>
           </div>
 
-          {/* Poster Grid - 5 columns on desktop, 2 on mobile */}
-          <div
-            ref={gridRef}
-            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4 lg:gap-5"
-          >
-            {aiPosters.map((poster) => (
-              <div
-                key={poster.id}
-                className="poster-item group relative aspect-[3/4] rounded-lg overflow-hidden cursor-pointer card-shadow"
-                onClick={() => setSelectedImage(poster)}
-              >
-                {/* Image */}
-                <img
-                  src={poster.src}
-                  alt={poster.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                
-                {/* Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-300" />
-                
-                {/* Content */}
-                <div className="absolute inset-0 flex flex-col justify-end p-3 sm:p-4">
-                  <p className="font-mono text-[10px] sm:text-xs text-neon uppercase tracking-wider mb-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
-                    {poster.category}
-                  </p>
-                  <h3 className="font-heading font-semibold text-sm sm:text-base text-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0 delay-75">
-                    {poster.title}
-                  </h3>
-                </div>
-                
-                
-                {/* Hover glow */}
-                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-                  <div className="absolute inset-0 shadow-neon" />
-                </div>
-                
-                {/* Corner accent */}
-                <div className="absolute top-2 right-2 w-2 h-2 bg-neon rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </div>
-            ))}
-          </div>
           {/* Bottom CTA */}
           <div className="mt-12 lg:mt-16 text-center">
             <p className="text-muted-foreground text-sm mb-4">
               Want to see more of my work?
             </p>
+
             <a
               href="https://displate.com/artist/PBoy?art=675ffb9ab5911"
               target="_blank"
@@ -279,6 +240,7 @@ const WorksSection = () => {
               <ExternalLink size={16} />
             </a>
           </div>
+
         </div>
       </div>
 
@@ -294,23 +256,24 @@ const WorksSection = () => {
           >
             <X size={28} />
           </button>
-          
-          <div
-             className="relative mx-auto flex flex-col items-center"
-    onClick={(e) => e.stopPropagation()}
-  >
-    {/* IMAGE */}
-    <img
-      src={selectedImage.src}
-      alt={selectedImage.title}
-      className="max-h-[85vh] aspect-[3/4] w-auto h-auto object-contain rounded-lg shadow-neon"
-    />
 
-    {/* TEXT */}
-    <div className="mt-4 text-center">
-      <p className="font-mono text-xs text-neon uppercase tracking-wider mb-1">
-        {selectedImage.category}
+          <div
+            className="relative mx-auto flex flex-col items-center"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* IMAGE */}
+            <img
+              src={selectedImage.src}
+              alt={selectedImage.title}
+              className="max-h-[85vh] aspect-[3/4] w-auto h-auto object-contain rounded-lg shadow-neon"
+            />
+
+            {/* TEXT */}
+            <div className="mt-4 text-center">
+              <p className="font-mono text-xs text-neon uppercase tracking-wider mb-1">
+                {selectedImage.category}
               </p>
+
               <h3 className="font-heading font-semibold text-xl text-foreground">
                 {selectedImage.title}
               </h3>
