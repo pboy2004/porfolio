@@ -64,28 +64,7 @@ const carPosters = [
   { id: 55, src: '/images/Porsche 911.jpg', title: 'Porsche 911', category: 'Poster Design' },
 
 ];
-const aiPosters = [
-  { id: 100, src: "/images/ai Ford F-150 Raptor R.jpg", title: "Ford F-150 Raptor R", category: "AI Work" },
-  { id: 101, src: "/images/ai Chevrolet Camaro ZL1.jpg", title: "Chevrolet Camaro ZL1", category: "AI Work" },
-  { id: 102, src: "/images/ai Lamborghini Huracán Sterrato.jpg", title: "Lamborghini Huracán Sterrato", category: "AI Work" },
-  { id: 114, src: "/images/ai Audi RS Q8.jpg", title: "Audi RS Q8", category: "AI Work" },
-  { id: 116, src: "/images/ai Mercedes-AMG G63.jpg", title: "Mercedes-AMG G63", category: "AI Work" },
-  { id: 103, src: "/images/ai Maserati GranTurismo Folgore.jpg", title: "Maserati GranTurismo Folgore", category: "AI Work" },
-  { id: 104, src: "/images/ai Rolls-Royce Spectre.jpg", title: "Rolls-Royce Spectre", category: "AI Work" },
-  { id: 105, src: "/images/ai Aston Martin Vanquish.jpg", title: "Aston Martin Vanquish", category: "AI Work" },
-  { id: 115, src: "/images/ai Porsche 911.jpg", title: "Porsche 911", category: "AI Work" },
-  { id: 117, src: "/images/ai Jaguar XKRS.jpg", title: "Jaguar XKRS", category: "AI Work" },
-  { id: 106, src: "/images/ai Koenigsegg Regera.jpg", title: "Koenigsegg Regera", category: "AI Work" },
-  { id: 107, src: "/images/ai Pagani Huayra.jpg", title: "Pagani Huayra", category: "AI Work" },
-  { id: 108, src: "/images/ai Bugatti Chiron Super Sport.jpg", title: "Bugatti Chiron Super Sport", category: "AI Work" },
-  { id: 119, src: "/images/ai ferrari la ferrari.jpg", title: "Ferrari La Ferrari", category: "AI Work" },
-  { id: 118, src: "/images/ai McLaren F1.jpg", title: "McLaren F1", category: "AI Work" },
-  { id: 109, src: "/images/ai McLaren Artura.jpg", title: "McLaren Artura", category: "AI Work" },
-  { id: 110, src: "/images/ai Nissan Z Nismo.jpg", title: "Nissan Z Nismo", category: "AI Work" },
-  { id: 111, src: "/images/ai Supra MK5.jpg", title: "Supra MK5", category: "AI Work" },
-  { id: 113, src: "/images/ai bmw m4 cswith filter.jpg", title: "BMW M4 cs", category: "AI Work" },
-  { id: 120, src: "/images/ai Porsche 718 Cayman GT4.jpg", title: "Porsche 718 Cayman GT4", category: "AI Work" },
-];
+
 
 const WorksSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
